@@ -1,0 +1,8 @@
+{
+  "_note": "Per character, as multiples of the letter height. ESTIMATES only. Tune them from real jobs, or give measured perimeter/area from the design file instead.",
+  "block":  {"width": 0.75, "perimeter": 3.4, "fill": 0.45},
+  "serif":  {"width": 0.75, "perimeter": 4.2, "fill": 0.40},
+  "script": {"width": 0.80, "perimeter": 5.0, "fill": 0.35},
+  "arabic": {"width": 0.55, "perimeter": 2.8, "fill": 0.35},
+  "space":  {"width": 0.30, "perimeter": 0.0, "fill": 0.0}
+}

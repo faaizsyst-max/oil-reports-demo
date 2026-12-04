@@ -1,0 +1,22 @@
+{
+  "project": "Shop front sign",
+  "client": "Beauty store",
+  "currency": "IQD",
+  "qty": 1,
+  "type": "face_lit",
+  "return_depth_mm": 80,
+  "lines": [
+    {"text": "BEAUTY", "height_mm": 600, "font": "block"},
+    {"text": "مكياج", "height_mm": 500},
+    {"text": "COSMETICS", "height_mm": 300, "measured": {"perimeter_m": 9.6, "face_area_m2": 0.32, "width_mm": 2300}}
+  ],
+  "materials": {"face": "ACR3", "back": "PVC6", "return": "ALU-RET", "led": "LED-MOD", "psu": "PSU-60"},
+  "extras": [{"name": "Mounting spacers", "material": "HINGE", "qty": 40}],
+  "processes": [
+    {"name": "CNC / laser cutting", "unit": "lm", "auto": "perimeter", "rate": 0},
+    {"name": "Return bending + assembly", "unit": "piece", "auto": "letters", "rate": 0},
+    {"name": "Installation", "unit": "job", "rate": 0}
+  ],
+  "overhead_pct": 10,
+  "pricing": {"mode": "per_cm_height", "rate": 0, "target_margin_pct": 30, "min_margin_pct": 15}
+}

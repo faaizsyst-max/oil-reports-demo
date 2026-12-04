@@ -1,0 +1,14 @@
+code,name,category,thickness_mm,buy_unit,sheet_w_mm,sheet_l_mm,cost,currency,waste_pct,notes
+MDF5,MDF 5mm,MDF,5,sheet,1220,2440,0,IQD,15,
+MDF8,MDF 8mm,MDF,8,sheet,1220,2440,0,IQD,15,
+MDF10,MDF 10mm,MDF,10,sheet,1220,2440,0,IQD,15,
+MDF18,MDF 18mm,MDF,18,sheet,1220,2440,0,IQD,15,
+PVC1,PVC / Plastic 1mm,Plastic,1,sheet,1220,2440,0,IQD,10,
+PVC2.5,PVC / Plastic 2.5mm,Plastic,2.5,sheet,1220,2440,0,IQD,10,
+PVC6,PVC / Plastic 6mm,Plastic,6,sheet,1220,2440,0,IQD,10,
+ACR3,Acrylic 3mm,Acrylic,3,sheet,1220,2440,0,IQD,12,
+ALU-RET,Aluminium return coil (channel letters),Metal,,lm,,,0,IQD,8,
+PRINT-VINYL,Printed vinyl,Print,,m2,,,0,IQD,10,
+LED-MOD,LED module 3-chip,Electrical,,piece,,,0,IQD,5,watts=0.72
+PSU-60,Power supply 60W,Electrical,,piece,,,0,IQD,0,watts=60
+HINGE,Hinge,Hardware,,piece,,,0,IQD,0,

@@ -1,0 +1,24 @@
+{
+  "project": "Floor stand 4 shelves",
+  "client": "FMCG brand",
+  "currency": "IQD",
+  "qty": 50,
+  "parts": [
+    {"name": "Side panel", "material": "MDF18", "w_mm": 400, "h_mm": 1800, "count": 2},
+    {"name": "Shelf", "material": "MDF10", "w_mm": 600, "h_mm": 380, "count": 4},
+    {"name": "Back panel", "material": "MDF5", "w_mm": 600, "h_mm": 1800, "count": 1},
+    {"name": "Header", "material": "PVC6", "w_mm": 640, "h_mm": 300, "count": 1},
+    {"name": "Shelf strips", "material": "PVC1", "w_mm": 600, "h_mm": 80, "count": 4},
+    {"name": "Print on sides + header", "material": "PRINT-VINYL", "qty": 1.65},
+    {"name": "Hinges", "material": "HINGE", "count": 4}
+  ],
+  "processes": [
+    {"name": "CNC cutting", "unit": "lm", "auto": "perimeter", "rate": 0},
+    {"name": "Painting", "unit": "m2", "auto": "area", "rate": 0},
+    {"name": "Assembly labour", "unit": "piece", "qty": 1, "rate": 0},
+    {"name": "Transport (whole order)", "unit": "job", "rate": 0}
+  ],
+  "overhead_pct": 10,
+  "sell_basis": {"w_mm": 640, "h_mm": 2100, "length_mm": 640},
+  "pricing": {"mode": "cost_plus", "markup_pct": 30, "target_margin_pct": 25, "min_margin_pct": 15}
+}
